@@ -1,7 +1,7 @@
 ---
 title: Veil Theme Showcase
 status: active
-version: 1.0.1
+version: 1.0.2
 tags:
   - theme/veil
   - design
