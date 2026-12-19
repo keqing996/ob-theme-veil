@@ -33,7 +33,7 @@ jobs:
             exit 1
           fi
 
-      - name: Create draft release
+      - name: Create release
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -41,5 +41,4 @@ jobs:
           gh release create "$tag" \
             --title="$tag" \
             --generate-notes \
-            --draft \
             manifest.json theme.css
