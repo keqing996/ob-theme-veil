@@ -48,8 +48,7 @@ function generateThemeCss() {
   const manifest = JSON.parse(readFileSync(MANIFEST_PATH, "utf8"));
   const header = [
     `/* ${manifest.name} ${manifest.version} · Obsidian desktop & mobile`,
-    "   Two embedded landscapes at EOF. Override --veil-image with none or url(...)",
-    "   on body.theme-light / body.theme-dark to change the artwork. */",
+    "   Embedded offline light and dark landscapes at EOF. */",
   ].join("\n");
 
   const partialNames = readdirSync(SRC_DIR)

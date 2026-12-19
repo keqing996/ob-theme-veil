@@ -1,6 +1,5 @@
 /* Veil 1.0.1 · Obsidian desktop & mobile
-   Two embedded landscapes at EOF. Override --veil-image with none or url(...)
-   on body.theme-light / body.theme-dark to change the artwork. */
+   Embedded offline light and dark landscapes at EOF. */
 
 body.theme-light {
   --veil-opacity: 0.31;
@@ -135,31 +134,14 @@ body {
   --font-text-theme: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
 }
 
-/* @settings
-
-name: Veil
-id: veil-theme
-settings:
-  -
-    id: veil-custom-image
-    title: Custom background image
-    title.zh: 自定义背景图片
-    description: 'Applies to both light and dark modes. Enter url("https://...") or url("app://local/path/to/image.jpg"), enter none to hide, or clear/reset to restore the built-in Veil artwork.'
-    description.zh: '浅色与深色模式共用。填写 url("https://...") 或 url("app://local/图片绝对路径")，填写 none 可隐藏背景，清空或重置可恢复内置默认风景。'
-    type: variable-text
-    default: ''
-
-*/
-
 /* A single stationary surface underneath the normal split tree. Keep opaque
    backgrounds for stacked panes and non-note views (e.g. PDFs and Canvas). */
 @media screen {
   .workspace-split.mod-root {
     --veil-cover: color-mix(in srgb, var(--veil-paper) calc(100% - 100% * var(--veil-opacity)), transparent);
-    --veil-active-image: var(--veil-custom-image, var(--veil-image, none));
 
     background-color: var(--veil-paper);
-    background-image: linear-gradient(var(--veil-cover), var(--veil-cover)), var(--veil-active-image);
+    background-image: linear-gradient(var(--veil-cover), var(--veil-cover)), var(--veil-image, none);
     background-size: cover;
     background-repeat: no-repeat;
     background-position: var(--veil-position);
@@ -171,12 +153,6 @@ settings:
     --file-header-border: 1px solid var(--veil-hairline);
     --file-header-font-size: 12.5px;
     --file-header-font-weight: 500;
-  }
-
-  @container style(--veil-custom-image: "") {
-    .workspace-split.mod-root {
-      --veil-active-image: var(--veil-image, none);
-    }
   }
 
   .workspace-split.mod-root .workspace-split,

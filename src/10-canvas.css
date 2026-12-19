@@ -3,10 +3,9 @@
 @media screen {
   .workspace-split.mod-root {
     --veil-cover: color-mix(in srgb, var(--veil-paper) calc(100% - 100% * var(--veil-opacity)), transparent);
-    --veil-active-image: var(--veil-custom-image, var(--veil-image, none));
 
     background-color: var(--veil-paper);
-    background-image: linear-gradient(var(--veil-cover), var(--veil-cover)), var(--veil-active-image);
+    background-image: linear-gradient(var(--veil-cover), var(--veil-cover)), var(--veil-image, none);
     background-size: cover;
     background-repeat: no-repeat;
     background-position: var(--veil-position);
@@ -18,12 +17,6 @@
     --file-header-border: 1px solid var(--veil-hairline);
     --file-header-font-size: 12.5px;
     --file-header-font-weight: 500;
-  }
-
-  @container style(--veil-custom-image: "") {
-    .workspace-split.mod-root {
-      --veil-active-image: var(--veil-image, none);
-    }
   }
 
   .workspace-split.mod-root .workspace-split,

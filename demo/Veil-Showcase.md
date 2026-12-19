@@ -45,8 +45,8 @@ Regular prose keeps generous reading rhythm (`46rem` readable line width, `1.78`
 > [!note] Frosted Glass Architecture
 > Only top-level blocks apply `backdrop-filter`. Nested cards inside blockquotes, callouts, or table cells avoid double-blurring.
 
-> [!tip] Custom Artwork
-> Override `--veil-image`, `--veil-opacity`, or `--veil-position` in a CSS snippet to swap the landscape or disable it with `none`.
+> [!tip] Veil Tuning
+> Override `--veil-opacity` or `--veil-position` in a CSS snippet to fine-tune the veil scrim opacity and focal point.
 
 > [!warning] Reduced Transparency
 > Enabling `prefers-reduced-transparency: reduce` or `forced-colors: active` automatically falls back to solid `--veil-pane` surfaces.
